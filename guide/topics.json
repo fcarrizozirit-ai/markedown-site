@@ -1,0 +1,105 @@
+[
+  {
+    "id":"start","title":"Getting Started","icon":"book",
+    "intro":"Try a short document to see how the visual editor, the outline and the saved Markdown file fit together.",
+    "image":"01-Visual-Editor.jpg","caption":"The outline follows your headings. Select one to jump to that section.",
+    "sections":[
+      ["Start with a blank page","Choose File → New Document (⌘N). Type Field notes, then press ⌥⌘1 to turn the line into a heading. Press Return and type a sentence. Select a word and press ⌘B to make it bold."],
+      ["Save your first document","Press ⌘S, choose a folder and save the document as Field notes.md. Open it again with ⌘O. In a plain text editor you’ll see the Markdown behind your formatting."],
+      ["Explore a complete example","Open Document Options (…) → Open Sample to try Field Notes. Use the Outline button to show or hide its headings. If you have an existing document, save your changes before opening the sample."],
+      ["Make a copy to share","Choose View → Show PDF Preview. Check the page breaks, then choose Export → PDF (.pdf). Keep the .md file for future edits."]
+    ]
+  },
+  {
+    "id":"files","title":"Files and autosave","icon":"folder",
+    "intro":"Keep an editable Markdown original alongside any copies you send to other people.",
+    "sections":[
+      ["Open or import?","Use File → Open for Markdown. Use File → Import Document for other formats. Import creates editable content and leaves the original file alone. Check complex layouts and save the result as a new Markdown file."],
+      ["Save a second version","Use File → Save As to continue working under a new name. Use Save Copy to leave the current document open at its original location. Save All writes changes across your open documents."],
+      ["Control autosave","Save a new file once to give it a location. Under MarkeDown → Settings → Editor, turn on Autosave Markdown files and choose the delay. If another app changes the same file, save a copy before resolving conflicting edits."],
+      ["Open Markdown by default","Go to Settings → Markdown Files → Make Default for Markdown Files. In Finder you can also select a .md file, choose Get Info, choose MarkeDown under Open with and click Change All."]
+    ]
+  },
+  {
+    "id":"format","title":"Writing and formatting","icon":"textformat",
+    "intro":"Select text to change individual words. Place the cursor in a paragraph to change the whole block.",
+    "sections":[
+      ["Style a paragraph","Choose a heading from Paragraph Style or use Format → Bulleted List, Numbered List, Task List or Quote. Press ⌥⌘0 to return to a normal paragraph."],
+      ["Format words and links","Select a phrase and press ⌘B for bold or ⌘I for italic. Press ⌘K to add a hyperlink and enter the address. Use Format → Clear Formatting to remove styling from a selection."],
+      ["Paste plain text","Plain text can keep punctuation such as ** around a word. To load an existing Markdown document with formatting, open the .md file. To style pasted words, remove any literal markers, select the words and use the toolbar."],
+      ["Show code","Select a word and press ⌘E for inline code. Use Insert → Code Block for several lines. The code button formats a selection or inserts a block when nothing is selected."],
+      ["Find a passage","Press ⌘F, type a word, then use ⌘G and ⇧⌘G to move between matches. Use View → Focus Mode to reduce distractions."]
+    ]
+  },
+  {
+    "id":"tables","title":"Tables and images","icon":"tablecells",
+    "intro":"Edit a grid in place and keep pictures with the document when you move it.",
+    "sections":[
+      ["Insert and resize a table","Choose Insert → Table, then click a cell to type. Hover over the divider between columns until the blue double arrow appears. Drag left or right to adjust the width."],
+      ["Work with several cells","Drag across cells or Shift-click the opposite corner of a rectangle. Open Table to copy, clear or merge the selection. Click a merged cell and choose Table → Split Cell to separate it again."],
+      ["Add a picture","Save the document, then paste or drag in a picture, or choose Insert → Image. By default, pasted and dropped images go into an assets folder beside the saved file. Unsaved documents embed pictures."],
+      ["Move a document safely","Copy the .md file and its assets folder together, keeping the relative paths intact. Change the folder name or copying preference in Settings → Images before adding new pictures."]
+    ]
+  },
+  {
+    "id":"export","title":"Pages, PDF and export","icon":"doc.richtext",
+    "intro":"Use Page View to write on sheets and PDF Preview to check the final page breaks.",
+    "image":"02-Live-PDF-Preview.jpg","caption":"PDF Preview refreshes beside the editor when you pause typing.",
+    "sections":[
+      ["Check the layout","Press ⇧⌘P to switch between continuous editing and Page View. Choose View → Show PDF Preview to inspect the exported pages. Page View keeps editable blocks together, so its breaks can differ from the PDF."],
+      ["Set paper and margins","In Settings → Page, Export and Print, choose A4, Letter or Legal, set margins and choose whether to include page numbers. Use ⌘P to print."],
+      ["Choose an export format","Open Export and select Word, PDF, HTML, OpenDocument, Rich Text, EPUB, Plain Text or JSON. Choose a destination and click Export. Use PDF to preserve page layout or Word to let a colleague edit the text."],
+      ["Check a scanned PDF","Choose File → Import Document. Review recognised text against the original, especially names, dates and columns. Use local images when exporting a document with pictures."]
+    ]
+  },
+  {
+    "id":"settings","title":"Settings and appearance","icon":"slider.horizontal.3",
+    "intro":"Adjust your reading view independently of the paper size you use for printing.",
+    "image":"03-Dark-Appearance.jpg","caption":"Choose Dark for a darker workspace, or System to follow macOS.",
+    "sections":[
+      ["Change the editor","Press ⌘, to open Settings. Under Editor choose System, Light or Dark. Adjust text size, line spacing and page width. Choose Use Paper Width to undo a custom width."],
+      ["Zoom without changing the file","Open the percentage menu at the bottom of the window. Fit Text Width fills the view with text. Fit Whole Page shows the sheet. Press ⌘0 to return to actual size."],
+      ["Find hidden tools","Make the window wider or open More Editor Tools. Show the outline with ⇧⌘O. The status bar counts displayed words and characters, including spaces but excluding line breaks."]
+    ]
+  },
+  {
+    "id":"shortcuts","title":"Keyboard Shortcuts","icon":"keyboard",
+    "intro":"⌘ Command     ⇧ Shift     ⌥ Option. Use these shortcuts in the editor.",
+    "sections":[
+      ["Documents","⌘N  New document\n⌘O  Open\n⇧⌘I  Import document\n⌘S  Save\n⇧⌘S  Save as\n⌘P  Print\n⌘W  Close document"],
+      ["Text","⌘B  Bold\n⌘I  Italic\n⌘U  Underline\n⌘E  Inline code\n⌥⌘C  Code block\n⌘K  Add hyperlink\n⌥⌘1–6  Heading level\n⌥⌘0  Normal paragraph"],
+      ["Blocks","⇧⌘7  Numbered list\n⇧⌘8  Bulleted list\n⇧⌘9  Task list\n⇧⌘B  Quote"],
+      ["Navigation","⌘F  Find\n⌘G  Find next\n⇧⌘G  Find previous\n⇧⌘O  Toggle outline\n⇧⌘F  Focus mode\n⇧⌘P  Toggle Page View\n⌘0  Actual size\n⌘,  Settings\n⌘?  MarkeDown Help"]
+    ]
+  },
+  {
+    "id":"markdown","title":"Markdown Reference","icon":"chevron.left.forwardslash.chevron.right",
+    "intro":"Compare the source in a .md file with its appearance in the editor. Open the file to interpret the syntax.",
+    "sections":[
+      ["Combining styles","For a short reminder, write **Bring** the *printed* copy in the source file. In the editor, select each word and apply Bold or Italic."],
+      ["Sharing with other editors","Colour, highlights and alignment use HTML. Table widths and merged cells use extra information in Markdown comments. Other editors may show a simple grid or omit some styling."]
+    ],
+    "examples":[["# Field notes","Field notes","heading"],["**Important**","Important","bold"],["*Emphasis*","Emphasis","italic"],["~~Removed~~","Removed","strike"],["`sample`","sample","code"],["- Notebook","•  Notebook","list"],["1. First step","1.  First step","number"],["- [x] Packed","☑  Packed","task"],["> Keep a copy","Keep a copy","quote"],["[Example](https://example.org)","Example","link"]]
+  },
+  {
+    "id":"faq","title":"Troubleshooting","icon":"questionmark.circle",
+    "intro":"Start with a copy of your document when investigating a problem.",
+    "sections":[
+      ["Why are asterisks visible in my PDF?","Check the editor first. If you can see the markers there, open the original .md file instead of pasting it as plain text. Or delete the markers, select the word, press ⌘B and check PDF Preview."],
+      ["Where did my pictures go?","Check that the assets folder is beside the Markdown file. Restore any moved files to their original relative paths or insert them again."],
+      ["Why does my Word document have different breaks?","Word lays out the text again using the paper size and margins. Choose PDF when the recipient needs exactly the same pagination."],
+      ["Why won’t Setapp activate?","Check that Setapp desktop is signed in to the account that owns MarkeDown. A different subscription email can give you a different licence. Check your connection before retrying."],
+      ["Can I work offline?","The editor and this guide use local files. Setapp handles licence checks separately. Opening an external link or sending an email may require a connection."],
+      ["Still stuck?","Choose Help → Report a Problem. Describe the steps, what you expected and what happened. Check the email before sending and leave out confidential document content."]
+    ]
+  },
+  {
+    "id":"changes","title":"What’s New","icon":"sparkles",
+    "intro":"MarkeDown 1.1 for Mac",
+    "sections":[
+      ["Your guide is built in","Press ⌘? to search the offline guide. The Help menu also opens Getting Started, Keyboard Shortcuts and the Markdown Reference directly."],
+      ["Get support from the editor","Contact Support opens a new email. Report a Problem fills in the app version, edition and macOS version. You decide what to send."],
+      ["Version 1.0","The first Mac release introduced visual Markdown editing, resizable tables, Page View, live PDF preview and eight export formats."]
+    ]
+  }
+]
