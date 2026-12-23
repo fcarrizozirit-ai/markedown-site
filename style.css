@@ -108,3 +108,14 @@ main>h1 {margin:1em 0 .6em;font-size:clamp(40px,5vw,64px);letter-spacing:-.055em
 #download h2 {margin:0 0 10px;font-size:clamp(22px,2.2vw,28px)}
 #download p {margin:0 0 12px}
 #download a {font-weight:650}
+#request-link {margin:20px 0 16px}
+#request-link label {font-size:15px;font-weight:650}
+.request-row {display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.request-row input,.request-row button {border-radius:9px;padding:12px 15px;font:inherit;line-height:1.4;font-size:16px}
+.request-row input {background:var(--bg);color:var(--ink);border:1px solid var(--muted);flex:2 1 270px;min-width:0;width:100%}
+.request-row button {color:var(--bg);background:var(--brand);border:none;cursor:pointer;font-weight:650;flex:1 0 auto}
+.request-row button:hover {text-decoration:underline}
+.request-row button:focus-visible {outline-color:var(--brand)}
+.request-row button:disabled {opacity:.72;cursor:progress}
+#download #link-result:not(:empty) {margin:14px 0 0;font-weight:550}
+#download .recovery-help {font-size:15px;margin:0;color:var(--muted)}

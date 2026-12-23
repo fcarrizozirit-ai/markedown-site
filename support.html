@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>MarkeDown Support</title>
-<link rel="icon" href="img/icon.png"><link rel="stylesheet" href="style.css?v=mac-13">
+<link rel="icon" href="img/icon.png"><link rel="stylesheet" href="style.css?v=links-1">
+<script defer src="download-link.js?v=1"></script>
 </head>
 <body>
 <header><a class="brand" href="index.html"><img src="img/icon.png" alt="">MarkeDown</a><nav aria-label="Main"><a href="help.html">User guide</a><a href="support.html" aria-current="page">Support</a></nav></header>
@@ -11,8 +12,17 @@
 <h1>Support</h1>
 <section class="lede" id="download" aria-labelledby="recover">
 <h2 id="recover">Need a new Mac download link?</h2>
-<p>Look for <strong>Welcome to MarkeDown for Mac</strong> in your inbox or junk folder. The private link works for seven days. If you lost the email or the link expired, contact support from your registered address. A new link replaces the old one. Your licence stays the same.</p>
-<a href="mailto:fcarrizozirit@languageteaching.es?subject=MarkeDown%20%E2%80%94%20replacement%20download%20link">Email support for a new link →</a>
+<p>Enter the email address on your MarkeDown licence. We’ll send a private installer link to that inbox. The link works for seven days.</p>
+<form id="request-link" method="post" hidden>
+<label for="registered">Registered email address</label>
+<div class="request-row">
+<input id="registered" type="email" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="254" pattern=".+@.+[.].+" required>
+<button type="submit">Email me a link</button>
+</div>
+<p id="link-result" role="status" aria-live="polite"></p>
+</form>
+<noscript><p>Enable JavaScript to request a link or email support from your registered address.</p></noscript>
+<p class="recovery-help">Lost access to your inbox? <a href="#change-email">Recover your licence</a></p>
 </section>
 <p>For help, email <a href="mailto:fcarrizozirit@languageteaching.es">fcarrizozirit@languageteaching.es</a>. Include your macOS version and what happened. Never send a sign-in code, a private link or payment details.</p>
 <p>Browse the <a href="help.html#account">installation guide</a>, <a href="help.html#shortcuts">keyboard shortcuts</a> or <a href="help.html#faq">troubleshooting tips</a>.</p>
@@ -27,7 +37,9 @@
 <p>Check your junk folder. After one minute, select <strong>Send again</strong>. Enter the newest six-digit code on the Mac that requested it. It works once and expires after five minutes.</p>
 <h2>Can I use another Mac?</h2>
 <p>Install the app on the other Mac and request a fresh code with the same registered email. Each Mac signs in separately. To move your work, copy your documents and their assets folders or use iCloud Drive.</p>
-<h2>What if my email address changes?</h2>
+<h2>Where is my download email?</h2>
+<p>Look for <strong>Your new MarkeDown download link</strong> in your inbox or junk folder. Check the address against your original welcome email. Allow five minutes between requests. We can send up to three replacement links per licence in 24 hours. An earlier link keeps working until it expires. If you still need help, <a href="mailto:fcarrizozirit@languageteaching.es?subject=MarkeDown%20download%20help">email support</a>.</p>
+<h2 id="change-email">What if my email address changes?</h2>
 <p>Find your licence ID in your welcome email or under <strong>MarkeDown → Account…</strong>. If you no longer have access to your inbox, email support from your new address. We’ll verify ownership before changing the address. Your licence ID stays the same. If you’ve also lost the ID, contact us for help.</p>
 <h2>What Mac do I need?</h2>
 <p>MarkeDown runs on Apple silicon and Intel Macs that support macOS 14 or later.</p>
