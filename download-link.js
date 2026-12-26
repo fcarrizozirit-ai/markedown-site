@@ -17,7 +17,7 @@ form.addEventListener('submit', async event => {
       headers: {'Content-Type': 'application/json'}, body: JSON.stringify({email}), signal: controller.signal
     })
     if (response.status !== 202) throw new Error()
-    result.textContent = 'If this address has an active licence, check your inbox and junk folder for “Your new MarkeDown download link”. Allow five minutes before requesting another.'
+    result.textContent = 'If this address has an active license, check your inbox and junk folder for “Your new MarkeDown download link”. Allow five minutes before requesting another.'
     form.reset()
   } catch {
     result.textContent = 'We couldn’t confirm your request. Check your connection and try again later, or email support below.'
